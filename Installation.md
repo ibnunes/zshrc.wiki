@@ -7,7 +7,7 @@
 
 **NOTE:** Running the script like `./setup.zsh` will not work properly
 
-## Alternative download method
+## Alternative download method (using curl)
 
 1. Navigate to a folder of your choosing (recommend the download folder)
 2. Run the command `curl https://raw.githubusercontent.com/thoga31/zshrc/master/setup.zsh -o setup.zsh`
