@@ -1,6 +1,10 @@
+## Requirements
+
+1. ZShell (http://zsh.sourceforge.net/ )
+
 ## Downloading the setup.zsh
 
-1. Get the script from the releases page
+1. Get the script from the [releases](https://github.com/thoga31/zshrc/releases/tag/1.0.0) page
 2. Open the terminal and navigate to the folder where you downloaded the script
 3. Run the command `chmod +x setup.zsh`
 4. Run the command `sh setup.zsh`
