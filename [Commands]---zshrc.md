@@ -2,6 +2,7 @@
 
 * [Overview](#overview)
 * [Syntax and Options](#syntax-and-options)
+* [Multi Alias Script](#multi-alias-script)
 
 ## Overview
 
@@ -26,3 +27,7 @@ And contains the following parameters:
 | --multi-alias   | Creates a new multi alias script                 | _none_                          |
 | -u              | Updates the zsh script                           | _none_                          |
 | -h              | Shows the help menu                              | _none_                          |
+
+## Multi Alias Script
+
+### Overview
