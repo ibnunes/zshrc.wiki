@@ -22,7 +22,7 @@ And contains the following parameters:
 | -r              | Reloads the zsh configurations                   | _none_                          |
 | -cr             | It's the usage of -c and -r                      | _(optional)_ configuration file |
 | -a              | Adds a new alias to the alias configuration file | <alias_name> <alias_command>    |
-| --create-config | Creates a new configuration file                 | <configuration name>            |
+| --create-config | Creates a new configuration file                 | <configuration_name>            |
 | --multi-alias   | Creates a new multi alias script                 | _none_                          |
 | -u              | Updates the zsh script                           | _none_                          |
 | -h              | Shows the help menu                              | _none_                          |
