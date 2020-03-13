@@ -6,4 +6,4 @@ Overview
 * File Structure
 
 Commands 
-* [zshrc]()
+* [zshrc](https://github.com/thoga31/zshrc/wiki/%5BCommands%5D---zshrc)
