@@ -2,22 +2,24 @@
 
 1. ZShell (http://zsh.sourceforge.net/ )
 
-## Downloading the setup.zsh
+## Downloading and Installing (recommended method)
 
-1. Get the script from the [releases](https://github.com/thoga31/zshrc/releases/tag/1.0.0) page
-2. Open the terminal and navigate to the folder where you downloaded the script
-3. Run the command `chmod +x setup.zsh`
-4. Run the command `sh setup.zsh`
+To install the scripts without cloning just enter the following command into the ZShell
 
-**NOTE:** Running the script like `./setup.zsh` will not work properly
+`zsh -c "$(curl -fsSL https://raw.githubusercontent.com/thoga31/zshrc/master/setup.zsh)"`
 
 ## Alternative download method (using curl)
 
 1. Navigate to a folder of your choosing (recommend the download folder)
 2. Run the command `curl https://raw.githubusercontent.com/thoga31/zshrc/master/setup.zsh -o setup.zsh`
-3. Run the command `chmod +x setup.zsh`
-4. Run the setup `sh setup.zsh`
-5. Follow the instructions
+3. Run the setup `zsh setup.zsh`
+4. Follow the instructions
+
+## Alternative download method (download from the releases page)
+
+1. Get the script from the [releases](https://github.com/thoga31/zshrc/releases/tag/1.0.0) page
+2. Open the terminal and navigate to the folder where you downloaded the script
+3. Run the command `zsh setup.zsh`
 
 **NOTE:** Running the script like `./setup.zsh` will not work properly
 
