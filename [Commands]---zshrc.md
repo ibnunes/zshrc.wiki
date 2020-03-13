@@ -28,7 +28,7 @@ And contains the following parameters:
 | -u              | Updates the zsh script                           | _none_                          |
 | -h              | Shows the help menu                              | _none_                          |
 
-**NOTE:** We do not recommend to change the `zsh` script located in `~/zshrc.d/zsh.zsh` because running `zshrc -u` will remove all changes done by the user. Create your own configuration file with `zshrc -c <config_name>` or `zsh --create-config <config_name>`
+**NOTE:** We do not recommend to change the `zsh` script located in `~/zshrc.d/zsh.zsh` because running `zshrc -u` will remove all changes done by the user. Create your own configuration file with `zshrc -c <config_name>` or `zshrc --create-config <config_name>`
 
 ## Multi Alias Script
 
